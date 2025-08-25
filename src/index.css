@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global font family */
+@layer base {
+  html {
+    font-family: 'Playfair Display', serif;
+  }
+  
+  body {
+    font-family: 'Playfair Display', serif;
+  }
+  
+  * {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+/* Loading screen styles extracted from inline HTML */
+.loading-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #f9fafb;
+}
+
+.loading-content {
+  text-align: center;
+}
+
+.logo-wrapper {
+  margin-bottom: 20px;
+}
+
+.logo-svg {
+  display: block;
+  margin: 0 auto;
+  width: 60px;
+  height: 60px;
+}
+
+.loading-text {
+  margin-top: 16px;
+  color: #6b7280;
+}
